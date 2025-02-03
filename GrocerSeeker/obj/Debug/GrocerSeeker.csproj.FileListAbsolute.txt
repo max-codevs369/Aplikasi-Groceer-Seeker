@@ -1,0 +1,15 @@
+C:\Users\RPL\source\repos\GrocerSeeker\GrocerSeeker\bin\Debug\GrocerSeeker.exe.config
+C:\Users\RPL\source\repos\GrocerSeeker\GrocerSeeker\bin\Debug\GrocerSeeker.exe
+C:\Users\RPL\source\repos\GrocerSeeker\GrocerSeeker\bin\Debug\GrocerSeeker.pdb
+C:\Users\RPL\source\repos\GrocerSeeker\GrocerSeeker\obj\Debug\GrocerSeeker.csproj.AssemblyReference.cache
+C:\Users\RPL\source\repos\GrocerSeeker\GrocerSeeker\obj\Debug\GrocerSeeker.Form1.resources
+C:\Users\RPL\source\repos\GrocerSeeker\GrocerSeeker\obj\Debug\GrocerSeeker.Properties.Resources.resources
+C:\Users\RPL\source\repos\GrocerSeeker\GrocerSeeker\obj\Debug\GrocerSeeker.csproj.GenerateResource.cache
+C:\Users\RPL\source\repos\GrocerSeeker\GrocerSeeker\obj\Debug\GrocerSeeker.csproj.CoreCompileInputs.cache
+C:\Users\RPL\source\repos\GrocerSeeker\GrocerSeeker\obj\Debug\GrocerSeeker.exe
+C:\Users\RPL\source\repos\GrocerSeeker\GrocerSeeker\obj\Debug\GrocerSeeker.pdb
+C:\Users\RPL\source\repos\GrocerSeeker\GrocerSeeker\obj\Debug\GrocerSeeker.FormCreateAccount.resources
+C:\Users\RPL\source\repos\GrocerSeeker\GrocerSeeker\obj\Debug\GrocerSeeker.MainForm.resources
+C:\Users\RPL\source\repos\GrocerSeeker\GrocerSeeker\obj\Debug\GrocerSeeker.FormProfile.resources
+C:\Users\RPL\source\repos\GrocerSeeker\GrocerSeeker\obj\Debug\GrocerSeeker.FormProduct.resources
+C:\Users\RPL\source\repos\GrocerSeeker\GrocerSeeker\obj\Debug\GrocerSeeker.FormTransaction.resources
